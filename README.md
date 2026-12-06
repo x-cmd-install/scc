@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,923 · **Forks**: 368 · **Open issues**: 348 · **Contributors**: 154
+- **Stars**: 8,925 · **Forks**: 369 · **Open issues**: 348 · **Contributors**: 154
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 440 · **Open PRs**: 5 · **Closed issues**: 325 · **Open issues**: 23 · **Commits**: 1736
+- **Releases**: 45 · **Merged PRs**: 440 · **Open PRs**: 6 · **Closed issues**: 325 · **Open issues**: 23 · **Commits**: 1736
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 11 | 2 | 0 | 0 | 15 |
-| last60d | 2026-10-06 | 0 | 44 | 3 | 2 | 2 | 53 |
-| 90d | 2026-09-06 | 1 | 55 | 3 | 3 | 2 | 63 |
-| last180d | 2026-06-08 | 2 | 103 | 3 | 12 | 3 | 142 |
-| 360d | 2025-12-10 | 3 | 139 | 5 | 17 | 4 | 200 |
-| last720d | 2024-12-15 | 5 | 210 | 5 | 37 | 10 | 295 |
+| 30d | 2026-11-06 | 0 | 11 | 3 | 0 | 0 | 13 |
+| last60d | 2026-10-07 | 0 | 44 | 4 | 2 | 2 | 50 |
+| 90d | 2026-09-07 | 1 | 55 | 4 | 3 | 2 | 59 |
+| last180d | 2026-06-09 | 2 | 103 | 4 | 12 | 3 | 136 |
+| 360d | 2025-12-11 | 3 | 139 | 6 | 17 | 4 | 198 |
+| last720d | 2024-12-16 | 5 | 210 | 6 | 37 | 10 | 295 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for scc lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T05:32:18Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T05:10:52Z._
