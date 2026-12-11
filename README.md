@@ -14,13 +14,13 @@ x install scc
 
 ## Code insight
 
-Total: **131,525** lines of code across **210** files in the top 5 languages.
+Total: **132,658** lines of code across **217** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 60,068 | 7,506 | 5,784 | 181 |
+| Go | 61,057 | 7,688 | 5,880 | 188 |
 | Graphql | 51,644 | 0 | 9,958 | 1 |
-| Json | 10,183 | 0 | 1 | 2 |
+| Json | 10,327 | 0 | 1 | 2 |
 | Java | 2,464 | 651 | 798 | 24 |
 | Html | 1,470 | 0 | 6 | 2 |
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.1.0` (2026-09-07)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-11
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 8,937 · **Forks**: 373 · **Open issues**: 349 · **Contributors**: 153
+- **Stars**: 8,942 · **Forks**: 373 · **Open issues**: 349 · **Contributors**: 157
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 439 · **Open PRs**: 18 · **Closed issues**: 325 · **Open issues**: 24 · **Commits**: 1736
+- **Releases**: 45 · **Merged PRs**: 453 · **Open PRs**: 2 · **Closed issues**: 334 · **Open issues**: 15 · **Commits**: 1750
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 11 | 15 | 0 | 1 | 13 |
-| last60d | 2026-10-11 | 0 | 40 | 16 | 2 | 3 | 49 |
-| 90d | 2026-09-11 | 0 | 52 | 16 | 3 | 3 | 58 |
-| last180d | 2026-06-13 | 2 | 100 | 16 | 11 | 4 | 135 |
-| 360d | 2025-12-15 | 3 | 137 | 18 | 17 | 5 | 197 |
-| last720d | 2024-12-20 | 5 | 207 | 18 | 37 | 11 | 294 |
+| 30d | 2026-11-11 | 0 | 25 | 2 | 1 | 0 | 27 |
+| last60d | 2026-10-12 | 0 | 54 | 2 | 5 | 0 | 63 |
+| 90d | 2026-09-12 | 0 | 66 | 2 | 6 | 0 | 72 |
+| last180d | 2026-06-14 | 2 | 114 | 2 | 14 | 1 | 149 |
+| 360d | 2025-12-16 | 3 | 151 | 2 | 21 | 1 | 211 |
+| last720d | 2024-12-21 | 5 | 221 | 2 | 44 | 4 | 307 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for scc lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T12:25:10Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T13:04:59Z._
