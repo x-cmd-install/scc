@@ -14,11 +14,11 @@ x install scc
 
 ## Code insight
 
-Total: **134,608** lines of code across **223** files in the top 5 languages.
+Total: **135,366** lines of code across **226** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 62,949 | 7,927 | 6,158 | 194 |
+| Go | 63,707 | 7,995 | 6,190 | 197 |
 | Graphql | 51,644 | 0 | 9,958 | 1 |
 | Json | 10,369 | 0 | 1 | 2 |
 | Java | 2,464 | 651 | 798 | 24 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.1.0` (2026-09-07)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-18
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 8,950 · **Forks**: 374 · **Open issues**: 349 · **Contributors**: 161
+- **Stars**: 8,951 · **Forks**: 374 · **Open issues**: 349 · **Contributors**: 161
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 461 · **Open PRs**: 1 · **Closed issues**: 336 · **Open issues**: 13 · **Commits**: 1759
+- **Releases**: 45 · **Merged PRs**: 468 · **Open PRs**: 0 · **Closed issues**: 336 · **Open issues**: 13 · **Commits**: 1766
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 28 | 1 | 1 | 0 | 32 |
-| last60d | 2026-10-18 | 0 | 59 | 1 | 5 | 0 | 64 |
-| 90d | 2026-09-18 | 0 | 71 | 1 | 6 | 0 | 79 |
-| last180d | 2026-06-20 | 2 | 121 | 1 | 12 | 1 | 153 |
-| 360d | 2025-12-22 | 3 | 158 | 1 | 21 | 1 | 220 |
-| last720d | 2024-12-27 | 5 | 229 | 1 | 43 | 4 | 316 |
+| 30d | 2026-11-18 | 0 | 35 | 0 | 1 | 0 | 39 |
+| last60d | 2026-10-19 | 0 | 64 | 0 | 5 | 0 | 71 |
+| 90d | 2026-09-19 | 0 | 78 | 0 | 6 | 0 | 86 |
+| last180d | 2026-06-21 | 2 | 128 | 0 | 12 | 1 | 160 |
+| 360d | 2025-12-23 | 3 | 165 | 0 | 21 | 1 | 227 |
+| last720d | 2024-12-28 | 5 | 236 | 0 | 43 | 4 | 323 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for scc lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T04:09:14Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T03:29:53Z._
