@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 468 · **Open PRs**: 1 · **Closed issues**: 336 · **Open issues**: 13 · **Commits**: 1766
+- **Releases**: 45 · **Merged PRs**: 468 · **Open PRs**: 2 · **Closed issues**: 336 · **Open issues**: 13 · **Commits**: 1766
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 34 | 1 | 1 | 0 | 35 |
-| last60d | 2026-10-22 | 0 | 59 | 1 | 5 | 0 | 58 |
-| 90d | 2026-09-22 | 0 | 76 | 1 | 6 | 0 | 82 |
-| last180d | 2026-06-24 | 2 | 122 | 1 | 12 | 1 | 136 |
-| 360d | 2025-12-26 | 3 | 165 | 1 | 21 | 1 | 227 |
-| last720d | 2024-12-31 | 5 | 236 | 1 | 43 | 4 | 323 |
+| 30d | 2026-11-22 | 0 | 33 | 2 | 1 | 0 | 35 |
+| last60d | 2026-10-23 | 0 | 57 | 2 | 4 | 0 | 58 |
+| 90d | 2026-09-23 | 0 | 75 | 2 | 6 | 0 | 82 |
+| last180d | 2026-06-25 | 2 | 121 | 2 | 12 | 1 | 136 |
+| 360d | 2025-12-27 | 3 | 165 | 2 | 21 | 1 | 227 |
+| last720d | 2025-01-01 | 5 | 236 | 2 | 43 | 4 | 323 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for scc lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T03:27:59Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T05:01:55Z._
